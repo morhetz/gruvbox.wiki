@@ -1,6 +1,6 @@
 Options
 -------------
-In order to change these options, type `let g:gruvbox_(option) = '(value)'` in your .vimrc (with quotes).
+In order to change these options, type `let g:gruvbox_(option) = '(value)'` in your .vimrc (with quotes) before the `colorscheme gruvbox` statement.
 
 
 ### g:gruvbox_bold
