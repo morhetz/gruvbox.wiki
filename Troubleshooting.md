@@ -9,3 +9,12 @@ That's known issue with Ubuntu GTK-themes and//or VTE-based terminals. Refer [â€
 
 If you are setting the value of `g:gruvbox_contrast_dark` or `g:gruvbox_contrast_light` and do not see any change try
 setting the contrast before `colorscheme gruvbox` in your configuration.
+
+
+#### 3. Cursor in insert mode not visible in iTerm is not visible
+
+- Open iTerm settings -> Profiles -> Colors
+
+- Change cursor color to white
+
+- Enable Smart box cursor color
