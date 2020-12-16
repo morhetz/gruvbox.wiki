@@ -11,6 +11,10 @@ default: `1`
 Enables italic text.  
 default: gui `1`, term `0`
 
+### g:gruvbox_transparent_bg
+Enables transparent background.
+default: `0`
+
 ### g:gruvbox_underline
 Enables underlined text.  
 default: `1`
