@@ -1,3 +1,0 @@
-https://github.co
-[AMI_Principles_Booklet.pdf](https://github.com/morhetz/gruvbox/files/9950676/AMI_Principles_Booklet.pdf)
-m/morhetz/glovebox/blob/master/CHANGELOG.md
