@@ -1,1 +1,1 @@
-Please read through the information on the right 👉
+Please read through the information pages on the right 👉
