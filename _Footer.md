@@ -1,1 +1,1 @@
-Check out the settings on the right
+Please read through the information on the right 👉
