@@ -1,1 +1,1 @@
-Please read through the information pages on the right 👉
+Please read through the information pages for installation and customization options 👉
