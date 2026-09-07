@@ -1,1 +1,1 @@
-Please read through the information pages for installation and customization options 👉
+Please read through the information pages for installation and customization options 👉: nothing in wiki 😹
